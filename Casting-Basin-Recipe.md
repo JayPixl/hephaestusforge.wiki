@@ -14,7 +14,7 @@ Pours a fluid from a faucet directly into the casting basin to produce a block o
   "type": "hephaestus:casting_basin",
   "fluid": {
     "id": "hephaestus:molten_iron",
-    "amount": 1296
+    "amount": 810
   },
   "result": {
     "id": "minecraft:iron_block",
@@ -55,7 +55,7 @@ Pours a fluid from a faucet directly into the casting basin to produce a block o
 ```json
 {
   "type": "hephaestus:casting_basin",
-  "fluid": { "id": "hephaestus:molten_iron", "amount": 1296 },
+  "fluid": { "id": "hephaestus:molten_iron", "amount": 810 },
   "result": { "id": "minecraft:iron_block" },
   "cooling_time": 120
 }
@@ -65,7 +65,7 @@ Pours a fluid from a faucet directly into the casting basin to produce a block o
 ```json
 {
   "type": "hephaestus:casting_basin",
-  "fluid": { "id": "hephaestus:molten_gold", "amount": 1296 },
+  "fluid": { "id": "hephaestus:molten_gold", "amount": 810 },
   "result": { "id": "minecraft:gold_block" },
   "cooling_time": 100
 }
@@ -75,7 +75,7 @@ Pours a fluid from a faucet directly into the casting basin to produce a block o
 ```json
 {
   "type": "hephaestus:casting_basin",
-  "fluid": { "id": "hephaestus:molten_copper", "amount": 1296 },
+  "fluid": { "id": "hephaestus:molten_copper", "amount": 810 },
   "result": { "id": "minecraft:copper_block" },
   "cooling_time": 90
 }
@@ -85,7 +85,7 @@ Pours a fluid from a faucet directly into the casting basin to produce a block o
 ```json
 {
   "type": "hephaestus:casting_basin",
-  "fluid": { "id": "hephaestus:molten_bronze", "amount": 1296 },
+  "fluid": { "id": "hephaestus:molten_bronze", "amount": 810 },
   "result": { "id": "yourmod:bronze_block" },
   "cooling_time": 130
 }
@@ -99,7 +99,7 @@ Pours a fluid from a faucet directly into the casting basin to produce a block o
 |-|--------------|---------------|
 | **Cast required** | Optional | No |
 | **Typical output** | Ingots, nuggets, gems | Blocks |
-| **Typical amount** | 16–288 mB | 1296 mB (1 block) |
+| **Typical amount** | 10–180 mB | 810 mB (1 block) |
 | **Cast consumed** | Configurable | N/A |
 
 ---
@@ -107,7 +107,7 @@ Pours a fluid from a faucet directly into the casting basin to produce a block o
 ## Notes
 
 - The basin does **not** accept casts — use the Casting Table for cast-based recipes
-- `1296 mB` = 1 block equivalent (9 ingots × 144 mB)
+- `810 mB` = 1 block equivalent (9 ingots × 90 mB)
 - Multiple basin recipes can exist for different fluids
 - `cooling_time` is in **ticks** (20 = 1 second)
 

@@ -17,7 +17,7 @@ Melts a single item into a fluid. Requires a fuel fluid in the tank below the me
   },
   "result": {
     "id": "hephaestus:molten_iron",
-    "amount": 144
+    "amount": 90
   },
   "fuel": {
     "id": "minecraft:lava",
@@ -56,7 +56,7 @@ You can use item tags instead of specific items:
   },
   "result": {
     "id": "hephaestus:molten_iron",
-    "amount": 144
+    "amount": 90
   },
   "fuel": {
     "id": "minecraft:lava",
@@ -76,7 +76,7 @@ You can use item tags instead of specific items:
 {
   "type": "hephaestus:melting",
   "ingredient": { "item": "minecraft:iron_ingot" },
-  "result": { "id": "hephaestus:molten_iron", "amount": 144 },
+  "result": { "id": "hephaestus:molten_iron", "amount": 90 },
   "fuel": { "id": "minecraft:lava", "amount": 100 },
   "temperature": 600,
   "time": 200

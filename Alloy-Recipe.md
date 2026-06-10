@@ -13,12 +13,12 @@ Combines **two or more fluids** inside the smeltery tank into a single output fl
 {
   "type": "hephaestus:alloy",
   "inputs": [
-    { "id": "hephaestus:molten_copper", "amount": 288 },
-    { "id": "hephaestus:molten_tin",    "amount": 144 }
+    { "id": "hephaestus:molten_copper", "amount": 90 },
+    { "id": "hephaestus:molten_tin",    "amount": 90 }
   ],
   "output": {
     "id": "hephaestus:molten_bronze",
-    "amount": 432
+    "amount": 180
   },
   "temperature": 600
 }
@@ -61,10 +61,10 @@ If yes → consume inputs, produce output
 {
   "type": "hephaestus:alloy",
   "inputs": [
-    { "id": "hephaestus:molten_copper", "amount": 288 },
-    { "id": "hephaestus:molten_tin",    "amount": 144 }
+    { "id": "hephaestus:molten_copper", "amount": 90 },
+    { "id": "hephaestus:molten_tin",    "amount": 90 }
   ],
-  "output": { "id": "hephaestus:molten_bronze", "amount": 432 },
+  "output": { "id": "hephaestus:molten_bronze", "amount": 180 },
   "temperature": 600
 }
 ```
@@ -74,10 +74,10 @@ If yes → consume inputs, produce output
 {
   "type": "hephaestus:alloy",
   "inputs": [
-    { "id": "hephaestus:molten_copper", "amount": 288 },
-    { "id": "hephaestus:molten_zinc",   "amount": 144 }
+    { "id": "hephaestus:molten_copper", "amount": 90 },
+    { "id": "hephaestus:molten_zinc",   "amount": 90 }
   ],
-  "output": { "id": "hephaestus:molten_brass", "amount": 432 },
+  "output": { "id": "hephaestus:molten_brass", "amount": 180 },
   "temperature": 600
 }
 ```
@@ -87,10 +87,10 @@ If yes → consume inputs, produce output
 {
   "type": "hephaestus:alloy",
   "inputs": [
-    { "id": "hephaestus:molten_gold",   "amount": 144 },
-    { "id": "hephaestus:molten_silver", "amount": 144 }
+    { "id": "hephaestus:molten_gold",   "amount": 90 },
+    { "id": "hephaestus:molten_silver", "amount": 90 }
   ],
-  "output": { "id": "hephaestus:molten_electrum", "amount": 288 },
+  "output": { "id": "hephaestus:molten_electrum", "amount": 90 },
   "temperature": 700
 }
 ```
@@ -100,11 +100,11 @@ If yes → consume inputs, produce output
 {
   "type": "hephaestus:alloy",
   "inputs": [
-    { "id": "hephaestus:molten_copper",  "amount": 144 },
-    { "id": "hephaestus:molten_silver",  "amount": 144 },
-    { "id": "hephaestus:molten_gold",    "amount": 144 }
+    { "id": "hephaestus:molten_copper",  "amount": 90 },
+    { "id": "hephaestus:molten_silver",  "amount": 90 },
+    { "id": "hephaestus:molten_gold",    "amount": 90 }
   ],
-  "output": { "id": "yourmod:molten_trinium", "amount": 432 },
+  "output": { "id": "yourmod:molten_trinium", "amount": 270 },
   "temperature": 900
 }
 ```

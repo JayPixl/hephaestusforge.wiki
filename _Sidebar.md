@@ -18,7 +18,7 @@
 
 | Unit | mB |
 |------|----|
-| Nugget | 16 |
-| Ingot | 144 |
-| Block | 1296 |
+| Nugget | 10 |
+| Ingot | 90 |
+| Block | 810 |
 | Bucket | 1000 |

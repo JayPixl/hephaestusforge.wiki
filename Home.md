@@ -47,11 +47,11 @@ Hephaestus uses **millibuckets (mB)** for all fluid amounts.
 
 | Unit | Amount |
 |------|--------|
-| 1 Nugget | `16 mB` |
-| 1 Ingot | `144 mB` |
-| 1 Block | `1296 mB` |
+| 1 Nugget | `10 mB` |
+| 1 Ingot | `90 mB` |
+| 1 Block | `810 mB` |
 | 1 Bucket | `1000 mB` |
 
 ---
 
-*Hephaestus Foundry is a port of Tinkers' Construct for Minecraft 26.1.*
+*Hephaestus Foundry is a reimagining of Tinkers' Construct for Minecraft 1.21 and 26.1.*

@@ -17,7 +17,7 @@ Pours a fluid from a faucet onto a cast item placed on the casting table, produc
   "cast_consumed": false,
   "fluid": {
     "id": "hephaestus:molten_iron",
-    "amount": 144
+    "amount": 90
   },
   "result": {
     "id": "minecraft:iron_ingot",
@@ -35,7 +35,7 @@ Pours a fluid from a faucet onto a cast item placed on the casting table, produc
   "cast_consumed": true,
   "fluid": {
     "id": "minecraft:lava",
-    "amount": 1000
+    "amount": 50
   },
   "result": {
     "id": "minecraft:magma_block",
@@ -51,7 +51,7 @@ Pours a fluid from a faucet onto a cast item placed on the casting table, produc
   "type": "hephaestus:casting_table",
   "fluid": {
     "id": "minecraft:lava",
-    "amount": 1000
+    "amount": 50
   },
   "result": {
     "id": "minecraft:obsidian",
@@ -85,7 +85,7 @@ Pours a fluid from a faucet onto a cast item placed on the casting table, produc
   "type": "hephaestus:casting_table",
   "cast": { "item": "hephaestus:ingot_cast" },
   "cast_consumed": false,
-  "fluid": { "id": "hephaestus:molten_gold", "amount": 144 },
+  "fluid": { "id": "hephaestus:molten_gold", "amount": 90 },
   "result": { "id": "minecraft:gold_ingot" },
   "cooling_time": 60
 }
@@ -97,7 +97,7 @@ Pours a fluid from a faucet onto a cast item placed on the casting table, produc
   "type": "hephaestus:casting_table",
   "cast": { "item": "hephaestus:nugget_cast" },
   "cast_consumed": false,
-  "fluid": { "id": "hephaestus:molten_iron", "amount": 16 },
+  "fluid": { "id": "hephaestus:molten_iron", "amount": 10 },
   "result": { "id": "minecraft:iron_nugget" },
   "cooling_time": 20
 }
@@ -109,7 +109,7 @@ Pours a fluid from a faucet onto a cast item placed on the casting table, produc
   "type": "hephaestus:casting_table",
   "cast": { "tag": "c:gems/diamond" },
   "cast_consumed": true,
-  "fluid": { "id": "hephaestus:molten_gold", "amount": 144 },
+  "fluid": { "id": "hephaestus:molten_gold", "amount": 90 },
   "result": { "id": "hephaestus:gem_cast" },
   "cooling_time": 80
 }
