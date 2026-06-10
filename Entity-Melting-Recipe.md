@@ -25,10 +25,10 @@ Damages living entities inside the smeltery to produce fluids. The entity takes 
 
 | Field | Type | Required | Default | Description |
 |-------|------|----------|---------|-------------|
-| `entity` | `string` | ✅ | — | Entity type identifier (`namespace:path`) |
-| `result_id` | `string` | ✅ | — | Fluid produced per hit (`namespace:path`) |
-| `result_amount` | `integer` | ✅ | — | Amount of fluid per hit in mB |
-| `damage` | `integer` | ❌ | `2` | Damage dealt per hit (2 = 1 ❤️) |
+| `entity` | `string` | `true` | — | Entity type identifier (`namespace:path`) |
+| `result_id` | `string` | `true` | — | Fluid produced per hit (`namespace:path`) |
+| `result_amount` | `integer` | `true` | — | Amount of fluid per hit in mB |
+| `damage` | `integer` | `false` | `2` | Damage dealt per hit (2 = 1 ❤️) |
 
 ---
 

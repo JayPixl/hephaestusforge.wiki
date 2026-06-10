@@ -34,13 +34,13 @@ Melts a single item into a fluid. Requires a fuel fluid in the tank below the me
 
 | Field | Type | Required | Description |
 |-------|------|----------|-------------|
-| `ingredient` | [Ingredient](https://minecraft.wiki/w/Recipe#Ingredient) | ✅ | The item to melt. Supports `item`, `tag` |
-| `result.id` | `string` | ✅ | Fluid identifier (`namespace:path`) |
-| `result.amount` | `integer` | ✅ | Amount of fluid produced in mB |
-| `fuel.id` | `string` | ✅ | Fuel fluid identifier |
-| `fuel.amount` | `integer` | ✅ | Fuel consumed per recipe |
-| `temperature` | `integer` | ✅ | Minimum temperature required |
-| `time` | `integer` | ✅ | Ticks to complete melting |
+| `ingredient` | [Ingredient](https://minecraft.wiki/w/Recipe#Ingredient) | `true` | The item to melt. Supports `item`, `tag` |
+| `result.id` | `string` | `true` | Fluid identifier (`namespace:path`) |
+| `result.amount` | `integer` | `true` | Amount of fluid produced in mB |
+| `fuel.id` | `string` | `true` | Fuel fluid identifier |
+| `fuel.amount` | `integer` | `true` | Fuel consumed per recipe |
+| `temperature` | `integer` | `true` | Minimum temperature required |
+| `time` | `integer` | `true` | Ticks to complete melting |
 
 ---
 

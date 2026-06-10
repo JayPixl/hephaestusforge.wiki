@@ -67,13 +67,13 @@ Pours a fluid from a faucet onto a cast item placed on the casting table, produc
 
 | Field | Type | Required | Default | Description |
 |-------|------|----------|---------|-------------|
-| `cast` | [Ingredient](https://minecraft.wiki/w/Recipe#Ingredient) | ❌ | none | Item placed on table as a cast mold |
-| `cast_consumed` | `boolean` | ❌ | `false` | Whether the cast is consumed on use |
-| `fluid.id` | `string` | ✅ | — | Fluid poured from faucet |
-| `fluid.amount` | `integer` | ✅ | — | Amount of fluid consumed in mB |
-| `result.id` | `string` | ✅ | — | Item produced |
-| `result.count` | `integer` | ❌ | `1` | Number of items produced |
-| `cooling_time` | `integer` | ✅ | — | Ticks to solidify |
+| `cast` | [Ingredient](https://minecraft.wiki/w/Recipe#Ingredient) | `false` | none | Item placed on table as a cast mold |
+| `cast_consumed` | `boolean` | `false` | `false` | Whether the cast is consumed on use |
+| `fluid.id` | `string` | `true` | — | Fluid poured from faucet |
+| `fluid.amount` | `integer` | `true` | — | Amount of fluid consumed in mB |
+| `result.id` | `string` | `true` | — | Item produced |
+| `result.count` | `integer` | `false` | `1` | Number of items produced |
+| `cooling_time` | `integer` | `true` | — | Ticks to solidify |
 
 ---
 

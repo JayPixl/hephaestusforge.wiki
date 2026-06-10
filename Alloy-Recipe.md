@@ -30,12 +30,12 @@ Combines **two or more fluids** inside the smeltery tank into a single output fl
 
 | Field | Type | Required | Description |
 |-------|------|----------|-------------|
-| `inputs` | `array` | ✅ | List of fluids to combine (minimum 2) |
-| `inputs[].id` | `string` | ✅ | Input fluid identifier (`namespace:path`) |
-| `inputs[].amount` | `integer` | ✅ | Amount consumed per craft in mB |
-| `output.id` | `string` | ✅ | Output fluid identifier |
-| `output.amount` | `integer` | ✅ | Amount produced in mB |
-| `temperature` | `integer` | ✅ | Minimum temperature required |
+| `inputs` | `array` | `true` | List of fluids to combine (minimum 2) |
+| `inputs[].id` | `string` | `true` | Input fluid identifier (`namespace:path`) |
+| `inputs[].amount` | `integer` | `true` | Amount consumed per craft in mB |
+| `output.id` | `string` | `true` | Output fluid identifier |
+| `output.amount` | `integer` | `true` | Amount produced in mB |
+| `temperature` | `integer` | `true` | Minimum temperature required |
 
 ---
 

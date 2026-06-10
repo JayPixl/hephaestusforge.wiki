@@ -30,11 +30,11 @@ Pours a fluid from a faucet directly into the casting basin to produce a block o
 
 | Field | Type | Required | Default | Description |
 |-------|------|----------|---------|-------------|
-| `fluid.id` | `string` | ✅ | — | Fluid poured from faucet (`namespace:path`) |
-| `fluid.amount` | `integer` | ✅ | — | Amount consumed in mB |
-| `result.id` | `string` | ✅ | — | Item or block produced |
-| `result.count` | `integer` | ❌ | `1` | Number of items produced |
-| `cooling_time` | `integer` | ✅ | — | Ticks to solidify |
+| `fluid.id` | `string` | `true` | — | Fluid poured from faucet (`namespace:path`) |
+| `fluid.amount` | `integer` | `true` | — | Amount consumed in mB |
+| `result.id` | `string` | `true` | — | Item or block produced |
+| `result.count` | `integer` | `false` | `1` | Number of items produced |
+| `cooling_time` | `integer` | `true` | — | Ticks to solidify |
 
 ---
 
