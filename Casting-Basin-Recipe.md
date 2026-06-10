@@ -1,4 +1,4 @@
-# 🪣 Casting Basin Recipe
+# Casting Basin Recipe
 
 **Type:** `hephaestus:casting_basin`  
 **Machine:** Casting Basin

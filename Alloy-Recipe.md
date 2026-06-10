@@ -1,4 +1,4 @@
-# ⚗️ Alloy Recipe
+# Alloy Recipe
 
 **Type:** `hephaestus:alloy`  
 **Machine:** Smeltery only

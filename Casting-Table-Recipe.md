@@ -1,4 +1,4 @@
-# 🪣 Casting Table Recipe
+# Casting Table Recipe
 
 **Type:** `hephaestus:casting_table`  
 **Machine:** Casting Table

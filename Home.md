@@ -1,12 +1,12 @@
-# 🔥 Hephaestus Foundry — Wiki
+# Hephaestus Forge — Wiki
 
 > A smeltery mod for Minecraft 26.1 · NeoForge 26.1.2+
 
-Welcome to the official documentation for **Hephaestus Foundry**. Here you'll find everything you need to create custom recipes using our datapacks or mods.
+Welcome to the official documentation for **Hephaestus Forge**. Here you'll find everything you need to create custom recipes using our datapacks or mods.
 
 ---
 
-## 📖 Recipe Types
+## Recipe Types
 
 | Recipe | Machine | Description |
 |--------|---------|-------------|
@@ -18,7 +18,7 @@ Welcome to the official documentation for **Hephaestus Foundry**. Here you'll fi
 
 ---
 
-## ⚙️ Quick Start
+## Quick Start
 
 All recipes are loaded from datapacks. Place your JSON files in:
 
@@ -30,7 +30,7 @@ The `type` field determines which machine processes the recipe.
 
 ---
 
-## 🌡️ Temperature Reference
+## Temperature Reference
 
 | Temperature | Description |
 |-------------|-------------|
@@ -41,7 +41,7 @@ The `type` field determines which machine processes the recipe.
 
 ---
 
-## 💧 Fluid Amount Reference
+## Fluid Amount Reference
 
 Hephaestus uses **millibuckets (mB)** for all fluid amounts.
 
@@ -54,4 +54,4 @@ Hephaestus uses **millibuckets (mB)** for all fluid amounts.
 
 ---
 
-*Hephaestus Foundry is a reimagining of Tinkers' Construct for Minecraft 1.21 and 26.1.*
+*Hephaestus Forge is a reimagining of Tinkers' Construct for Minecraft 1.21 and 26.1.*

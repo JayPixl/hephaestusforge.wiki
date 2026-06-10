@@ -1,4 +1,4 @@
-# 🔥 Melting Recipe
+# Melting Recipe
 
 **Type:** `hephaestus:melting`  
 **Machines:** Melter, Smeltery

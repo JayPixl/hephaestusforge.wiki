@@ -1,4 +1,4 @@
-# ☠️ Entity Melting Recipe
+# Entity Melting Recipe
 
 **Type:** `hephaestus:entity_melting`  
 **Machine:** Smeltery only
