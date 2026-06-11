@@ -1,4 +1,4 @@
-# Hephaestus Forge — Wiki
+# Hephaestus Forge Wiki
 
 > A smeltery mod for Minecraft 1.21.1/26.1.2
 
