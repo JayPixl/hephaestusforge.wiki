@@ -3,7 +3,7 @@
 **Type:** `hephaestus:casting_basin`  
 **Machine:** Casting Basin
 
-Pours a fluid from a faucet directly into the casting basin to produce a block or item. Unlike the Casting Table, the basin does **not** use a cast — it works by itself.
+Pours a fluid from a faucet directly into the casting basin to produce a block or item. Unlike the Casting Table, the basin does **not** use a cast it works by itself.
 
 ---
 
@@ -43,7 +43,7 @@ Pours a fluid from a faucet directly into the casting basin to produce a block o
 ```
 1. Faucet pours fluid into the basin
 2. When the basin has enough fluid for the recipe → solidification begins
-3. After cooling_time ticks → result item appears on top of basin
+3. After cooling time ticks → result item appears on top of basin
 4. Player collects the result
 ```
 

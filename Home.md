@@ -1,6 +1,6 @@
 # Hephaestus Forge — Wiki
 
-> A smeltery mod for Minecraft 26.1 · NeoForge 26.1.2+
+> A smeltery mod for Minecraft 1.21.1/26.1.2
 
 Welcome to the official documentation for **Hephaestus Forge**. Here you'll find everything you need to create custom recipes using our datapacks or mods.
 

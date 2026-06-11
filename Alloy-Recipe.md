@@ -50,7 +50,7 @@ Every tick, the smeltery checks:
 If yes → consume inputs, produce output
 ```
 
-> Alloying is **continuous** — it will keep producing as long as all inputs are available.
+> Alloying is **continuous** it will keep producing as long as all inputs are available.
 
 ---
 
@@ -114,7 +114,7 @@ If yes → consume inputs, produce output
 ## Notes
 
 - There is **no limit** to the number of inputs (minimum 2)
-- Input fluids are consumed in the **exact amounts** specified — no partial crafting
+- Input fluids are consumed in the **exact amounts** specified no partial crafting
 - Output is added to the tank. If the tank is full, alloying pauses
 - Multiple alloy recipes can be active simultaneously if different fluids are present
 
