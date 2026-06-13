@@ -2,7 +2,7 @@
 
 **Used by:** Melter, Smeltery
 
-Hephaestus Forge does not have a separate fuel recipe type. **Fuel is declared inside [`hephaestus:melting`](Melting-Recipe) recipes** — any fluid used as the `fuel` field of any melting recipe is automatically recognized as a valid fuel, and its temperature is derived from the highest `temperature` value found across all recipes that use it.
+Hephaestus Forge does not have a separate fuel recipe type. **Fuel is declared inside [`hephaestus:melting`](Melting-Recipe) recipes** any fluid used as the `fuel` field of any melting recipe is automatically recognized as a valid fuel, and its temperature is derived from the highest `temperature` value found across all recipes that use it.
 
 ---
 
@@ -17,7 +17,7 @@ Fuel temperature = max(temperature) across all MeltingRecipes where fuel.id == t
 This means:
 - A fluid used in a recipe with `temperature: 800` provides **800°** of heat.
 - If the same fluid also appears in another recipe with `temperature: 1400`, it provides **1400°** instead.
-- **The temperature is not hardcoded** — it is always the maximum across all recipes that reference that fluid as fuel.
+- **The temperature is not hardcoded** it is always the maximum across all recipes that reference that fluid as fuel.
 
 ---
 
@@ -78,7 +78,7 @@ ServerEvents.recipes(event => {
 
 ## High-Temperature Fuels
 
-There is **no hardcoded upper limit** on temperature. You can register a fuel at any temperature value — including extreme values like `20000`.
+There is **no hardcoded upper limit** on temperature. You can register a fuel at any temperature value including extreme values like `20000`.
 
 ```json
 {
@@ -91,13 +91,13 @@ There is **no hardcoded upper limit** on temperature. You can register a fuel at
 }
 ```
 
-> **Warning:** A fuel registered at a very high temperature will be able to process **all** melting recipes with a lower temperature requirement. There is no way to restrict a fuel to specific recipes only — if a recipe's `temperature` is less than or equal to the fuel's heat output, it will be processed.
+> **Warning:** A fuel registered at a very high temperature will be able to process **all** melting recipes with a lower temperature requirement. There is no way to restrict a fuel to specific recipes only if a recipe's `temperature` is less than or equal to the fuel's heat output, it will be processed.
 
 ---
 
 ## JEI Integration
 
-Fuels appear automatically in the **Melting** and **Smeltery** JEI categories. No additional registration is needed — any fluid that appears as `fuel` in at least one loaded melting recipe will be shown in JEI as a valid fuel, alongside its effective temperature.
+Fuels appear automatically in the **Melting** and **Smeltery** JEI categories. No additional registration is needed any fluid that appears as `fuel` in at least one loaded melting recipe will be shown in JEI as a valid fuel, alongside its effective temperature.
 
 ---
 
