@@ -14,10 +14,16 @@
 
 ---
 
+## Mechanics
+
+* [ Fuel](Fuel)
+
+---
+
 ## Reference
 
 | Unit | mB |
-|------|----|
+|------|-----|
 | Nugget | 10 |
 | Ingot | 90 |
 | Block | 810 |

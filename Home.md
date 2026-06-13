@@ -18,6 +18,14 @@ Welcome to the official documentation for **Hephaestus Forge**. Here you'll find
 
 ---
 
+## Mechanics
+
+| Topic | Description |
+|-------|-------------|
+| [Fuel](Fuel) | How fuel fluids work, how to register custom fuels and set temperature |
+
+---
+
 ## Quick Start
 
 All recipes are loaded from datapacks. Place your JSON files in:
