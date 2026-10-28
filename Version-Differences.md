@@ -64,11 +64,13 @@ The cast fields are the same. Only `result` changes shape:
 
 ## Block differences
 
-1.21.1 has two tank blocks — **Seared Ingot Tank** and **Seared Fuel Tank** — which are mechanically identical. 26.1 replaces both with a single **Seared Tank**.
+1.21.1 and 26.1 both register **Seared Ingot Tank** (`hephaestus:seared_ingot_tank`) and **Seared Fuel Tank** (`hephaestus:seared_fuel_tank`), both backed by `SearedTankBlock`. No tank block was removed or merged on 26.1.
+
+The block delta between the branches is limited to the recipes and machine code, not the tank ids.
 
 ## Data differences
 
-These are shipped recipes, not format changes — expect the counts and values to drift as the maintainer edits datagen.
+These are shipped recipes, not format changes — expect the counts and values to drift as the maintainer edits datagen. Counts are **file counts**, including conditional compat recipes; [Recipes](Recipes) lists the base-install numbers.
 
 | | 1.21.1 | 26.1 |
 |---|---|---|

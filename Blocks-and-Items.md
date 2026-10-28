@@ -18,7 +18,7 @@ Everything the mod adds that you can hold or place. Capacities and crafting cost
 | **Seared Lamp** | Full-strength light source. | Forge Brick + glowstone |
 | **Seared Ladder** | A ladder. | Forge Brick + Fancy Seared Bricks |
 
-> **26.1** replaces the two tanks with a single **Seared Tank**. See [Version Differences](Version-Differences).
+> **26.1** registers the same two tank blocks — no tank was merged or removed. See [Version Differences](Version-Differences).
 
 ## Building blocks
 
@@ -53,18 +53,20 @@ Five variants, all valid Smeltery walls:
 
 ## Casts
 
-Casts shape what a Casting Table produces. Seven are obtainable; each is made by pouring 90 mB of **molten copper** over an existing item, which is consumed.
+Casts shape what a Casting Table produces. Six have a recipe; each is made by pouring 90 mB of **molten copper** over an existing item, which is consumed.
 
 | Cast | Made by pouring copper over |
 |---|---|
-| Ingot Cast | any ingot |
-| Nugget Cast | any nugget |
-| Gem Cast | any gem |
-| Gear Cast | any gear |
-| Plate Cast | any plate |
-| Rod Cast | any stick or blaze rod |
+| Ingot Cast | any `c:ingots` item |
+| Nugget Cast | any `c:nuggets` item |
+| Gem Cast | any `c:gems` item |
+| Rod Cast | a stick or blaze rod |
+| Gear Cast | any `c:gears` item — needs another mod to supply one |
+| Plate Cast | any `c:plates` item — needs another mod to supply one |
 | Coin Cast | **Unobtainable** — nothing produces it |
 | **Blank Cast** | **Unobtainable** — the item exists but nothing produces it |
+
+In a base 1.21.1 install only the Ingot, Nugget, Gem and Rod casts are actually makeable; vanilla has no gear or plate to pour copper over.
 
 Useful to know: a Casting Table with **no cast** can only make two things in 1.21.1 — a Heavy Core (810 mB) and a Shulker Shell (90 mB). Everything else needs a cast.
 
